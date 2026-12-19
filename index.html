@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- navigation bar -->
+    <header id="top-bar">
+        <div class="brand">
+            <span class="logo-icon">
+                <img id="logo" src="image_f6bf7594.jpg" alt="">
+            </span>
+            <h1>Flashflow</h1>
+        </div>
+        <nav class="top-actions">
+            <button id="btn-import-notes">Import notes</button>
+            <button id="btn-user-cards">User-made cards</button>
+            <button id="btn-dark-mode">Dark mode</button>
+        </nav>
+        <!-- Main workspace -->
+        <div id="App-container">
+
+            <aside id="deck-sidebar">
+                <h2>Choose a subject</h2>
+                <div class="subject-list">
+                    <button class="subject-btn">Chemistry</button>
+                    <button class="subject-btn">Physics</button>
+                </div>
+                <hr>
+                <ul id="deck-list">
+                    <li>
+                        <span>Organic Chemistry Basics</span>
+                        <button class="study-btn">Study</button>
+                    </li>
+                    <li>
+                        <span>Atomic structure</span>
+                        <button class="study-btn">Study</button>
+                    </li>
+                    <li>
+                        <span>Acids & Bases</span>
+                        <button class="study-btn">Study</button>
+                    </li>
+                </ul>
+                <div class="new-deck-box">
+                    <input type="text" id="new-deck-input" placeholder="New deck name">
+                    <button id="btn-add-deck">Add deck</button>
+                </div>
+            </aside>
+            <!-- right main area -->
+            <main id="study-stage">
+                <section id="study-header">
+                    <h2 id="current-subject-title">Organic Chemistry Basics</h2>
+                    <p id="card-counter">Flash cards: 2 / 10</p>
+
+                    <div id="progress-nodes">
+                        <span class="node mastered"></span>
+                        <span class="node learning"></span>
+                        <span class="node new"></span>
+                        <span class="node new"></span>
+                        <span class="node new"></span>
+                        <span class="node new"></span>
+                        <span class="node new"></span>
+                        <span class="node new"></span>
+                        <span class="node new"></span>
+                        <span class="node new"></span>
+                    </div>
+
+                </section>
+            </main>
+        </div>
+    </header>
+</body>
+
+</html>
