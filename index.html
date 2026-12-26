@@ -5,6 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Flashcard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -20,8 +24,9 @@
         <nav class="top-actions">
             <button id="btn-import-notes">Import notes</button>
             <button id="btn-user-cards">User-made cards</button>
-            <button id="btn-dark-mode">Dark mode</button>
+            <button id="btn-theme-toggle">Dark mode</button>
         </nav>
+    </header>
         <!-- Main workspace -->
         <div id="App-container">
 
@@ -71,9 +76,35 @@
                     </div>
 
                 </section>
+                <section id="flashcard-area">
+                    <div id="flashcard">
+                        <div class="card-front">
+                            <p id="card-question">
+                                How many atoms are in 1 molecule of NH4?
+                            </p>
+                            <small>Click to flip</small>
+                        </div>
+                        <div class="card-back">
+                            <p id="card-ans">
+                                5
+                            </p>
+                        </div>
+                    </div>
+                </section>
+                <section id="study-controls">
+                    <div class="nav-buttons">
+                        <button id="btn-prev">&lt; Prev</button>
+                        <button id="btn-flip">Flip Card</button>
+                        <button id="btn-next">Next &gt;</button>
+                    </div>
+                    <div class="rating-buttons">
+                        <button class="rate-btn hard">Hard (1)</button>
+                        <button class="rate-btn good">Good (2)</button>
+                        <button class="rate-btn easy">Easy (3)</button>
+                    </div>
+                </section>
             </main>
         </div>
-    </header>
 </body>
 
 </html>
