@@ -1,3 +1,75 @@
-#logo{
-    width:20%
+#logo {
+    width: 20%
+}
+
+:root {
+    --bg-page: #f4f6f9;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --accent-orange: #f97316;
+    /* Matches his mockup buttons */
+    --accent-orange-hover: #ea580c;
+    --accent-green: #22c55e;
+    /* Matches his "Study" & mastered colors */
+    --card-surface: #cbd5e1;
+    /* Matches his slate flashcard box */
+    --border-color: #e2e8f0;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+/* top navigation bar(flex box) */
+#top-bar {
+  background-color: var(--bg-card);
+  border-bottom: 2px solid var(--border-color);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.top-actions {
+  display: flex;
+  gap: 1rem;
+}
+.top-actions button {
+  background-color: var(--accent-orange);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.top-actions button:hover {
+    background-color: var(--accent-orange-hover);
+}
+#btn-theme-toggle {
+    background-color: var(--text-main);
+}
+#App-container {
+    flex:1;
+    display:grid;
+    grid-template-columns: 320px 1fr;
+    overflow:hidden;
+}
+/* left sidebar */
+#deck-sidebar {
+    background-color: var(--bg-card);
+    border-right:4px solid var(--border-color);
+    padding:1.5rem;
+    display:flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    overflow:auto;
 }
